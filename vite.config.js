@@ -1,0 +1,2 @@
+import vue from '@vitejs/plugin-vue'
+export default {base:process.env.SITE_BASE||"/",plugins:[vue()],build:{rollupOptions:{input:["index.html", "about/index.html", "tariff/index.html", "blog/index.html", "contact/index.html", "blog/buy/index.html", "blog/transport/index.html", "blog/receive/index.html"]}}}
